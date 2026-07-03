@@ -1,5 +1,6 @@
 package com.example.demo.service;
 
+import com.example.demo.dto.PaginatedResponse;
 import com.example.demo.model.User;
 import com.example.demo.repository.UserRepository;
 import org.springframework.stereotype.Service;
@@ -18,6 +19,13 @@ public class UserService {
 
     public List<User> getAllUsers() {
         return userRepository.findAll();
+    }
+
+    public PaginatedResponse<User> getUsers(int page, int size) {
+        List<User> users = userRepository.findAll(page, size);
+        int totalElements = userRepository.count();
+        int totalPages = (int) Math.ceil((double) totalElements / size);
+        return new PaginatedResponse<>(users, page, size, totalElements, totalPages);
     }
 
     public User getUserById(Long id) {
