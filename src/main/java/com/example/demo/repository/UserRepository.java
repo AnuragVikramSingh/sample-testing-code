@@ -47,6 +47,7 @@ public class UserRepository {
     }
 
     public User save(User user) {
+        System.out.println("Save user");
         users.add(user);
         return user;
     }
