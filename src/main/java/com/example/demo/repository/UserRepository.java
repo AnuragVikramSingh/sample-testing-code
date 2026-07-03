@@ -13,7 +13,14 @@ public class UserRepository {
     private final List<User> users = new ArrayList<>(List.of(
             new User(1L, "John Doe", "john.doe@example.com"),
             new User(2L, "Jane Smith", "jane.smith@example.com"),
-            new User(3L, "Bob Johnson", "bob.johnson@example.com")
+            new User(3L, "Bob Johnson", "bob.johnson@example.com"),
+            new User(4L, "Alice Williams", "alice.williams@example.com"),
+            new User(5L, "Charlie Brown", "charlie.brown@example.com"),
+            new User(6L, "Diana Prince", "diana.prince@example.com"),
+            new User(7L, "Edward Norton", "edward.norton@example.com"),
+            new User(8L, "Fiona Apple", "fiona.apple@example.com"),
+            new User(9L, "George Lucas", "george.lucas@example.com"),
+            new User(10L, "Hannah Montana", "hannah.montana@example.com")
     ));
 
     public List<User> findAll() {
