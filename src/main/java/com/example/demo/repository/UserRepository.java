@@ -20,6 +20,19 @@ public class UserRepository {
         return users;
     }
 
+    public List<User> findAll(int page, int size) {
+        int fromIndex = page * size;
+        if (fromIndex >= users.size()) {
+            return List.of();
+        }
+        int toIndex = Math.min(fromIndex + size, users.size());
+        return users.subList(fromIndex, toIndex);
+    }
+
+    public int count() {
+        return users.size();
+    }
+
     public Optional<User> findById(Long id) {
         return users.stream()
                 .filter(user -> user.getId().equals(id))
