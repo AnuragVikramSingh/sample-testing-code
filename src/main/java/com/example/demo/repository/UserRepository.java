@@ -20,9 +20,7 @@ public class UserRepository {
             new User(7L, "Edward Norton", "edward.norton@example.com"),
             new User(8L, "Fiona Apple", "fiona.apple@example.com"),
             new User(9L, "George Lucas", "george.lucas@example.com"),
-            new User(10L, "Hannah Montana", "hannah.montana@example.com"),
-            new User(11L, "Alice Norton", "alice.norton@example.com"),
-            new User(12L, "George Smith", "george.smith@example.com")
+            new User(10L, "Hannah Montana", "hannah.montana@example.com")
     ));
 
     public List<User> findAll() {
