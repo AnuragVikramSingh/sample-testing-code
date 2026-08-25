@@ -1,13 +1,25 @@
 package com.example.demo.dto;
 
+import io.swagger.v3.oas.annotations.media.Schema;
+
 import java.util.List;
 
+@Schema(description = "Paginated response wrapper containing a list of items with pagination metadata")
 public class PaginatedResponse<T> {
 
+    @Schema(description = "List of items in the current page")
     private List<T> content;
+
+    @Schema(description = "Current page number (zero-based)", example = "0")
     private int page;
+
+    @Schema(description = "Number of items per page", example = "10")
     private int size;
+
+    @Schema(description = "Total number of items across all pages", example = "25")
     private long totalElements;
+
+    @Schema(description = "Total number of pages", example = "3")
     private int totalPages;
 
     public PaginatedResponse() {
